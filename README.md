@@ -6,4 +6,4 @@ My research explores how human-directed teams of frontier AI systems can contrib
 
 My current principal research interest is even-cycle-intersecting families of permutations.
 
-[Research index](https://github.com/kbuehler17/math-research-index) · [Principal preprint](https://doi.org/10.5281/zenodo.25393292) · [Formal proofs](https://github.com/kbuehler17/eci-lean)
+[Research index](https://github.com/kbuehler17/math-research-index) · [Selected Publications](https://github.com/kbuehler17/selected-publications) · [Principal preprint](https://doi.org/10.5281/zenodo.25393292) · [Formal proofs](https://github.com/kbuehler17/eci-lean)
