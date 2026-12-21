@@ -1,0 +1,9 @@
+# Kevin Buehler | Independent mathematical researcher
+
+I work on topics including extremal combinatorics, Ramsey theory, computational number theory and formal verification using Lean 4.
+
+My research explores how human-directed teams of frontier AI systems can contribute to mathematical discovery, proof development and independent verification.
+
+My current principal research interest is even-cycle-intersecting families of permutations.
+
+[Research index](https://github.com/kbuehler17/math-research-index) · [Principal preprint](https://doi.org/10.5281/zenodo.25393292) · [Formal proofs](https://github.com/kbuehler17/eci-lean)
