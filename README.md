@@ -1,6 +1,6 @@
 # Kevin Buehler | Researcher
 
-I use agentic AI to test how it could change research and professional work across mathematics, science, law, finance, business and other fields. Mathematics is one of my current areas of exploration.
+I use agentic AI to test how it could change research and professional work across domains including mathematics, science, law, finance and business. Mathematics is one of my current areas of exploration.
 
 In mathematics, I have been working on topics including combinatorics, Ramsey theory, computational number theory and formal verification using Lean 4.
 
