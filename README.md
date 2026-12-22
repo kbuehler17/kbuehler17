@@ -1,4 +1,4 @@
-# Kevin Buehler | Researcher
+# Kevin Buehler | Independent Researcher
 
 I use agentic AI to test how it could change research and professional work across domains including mathematics, science, law, finance and business. Mathematics is one of my current areas of exploration.
 
